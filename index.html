@@ -1,35 +1,79 @@
 <!DOCTYPE html>
 <html lang="pt-BR">
+
 <head>
+
     <meta charset="UTF-8">
+
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>Login</title>
+
 
     <link rel="stylesheet" href="style.css">
 
+
     <link href="https://fonts.cdnfonts.com/css/sf-pro-display" rel="stylesheet">
+
+
 </head>
+
 
 <body>
 
+
 <div id="app">
 
+
+    <!-- LOGO MÓVEL -->
+
+    <div id="movingLogo">
+
+        <img src="./img/estrela3d.jpg" alt="Logo">
+
+    </div>
+
+
+    <!-- RASTRO -->
+
+    <canvas id="trailCanvas"></canvas>
+
+
+
+
+
     <!-- LOGIN -->
+
     <section id="loginPage" class="page active">
 
+
         <button class="themeButton" onclick="changeTheme()">
+
             ☀
+
         </button>
+
+
 
 
         <div class="loginBox">
 
-            <h1>Entrar</h1>
+
+            <h1>
+
+                Entrar
+
+            </h1>
+
+
+
 
             <input 
             id="user"
             placeholder="id"
             type="text">
+
+
 
 
             <input 
@@ -38,67 +82,116 @@
             type="password">
 
 
+
+
+
             <p id="error">
+
                 senha ou id inválidos.
+
             </p>
 
 
+
+
+
             <button class="mainButton" onclick="login()">
+
                 Entrar
+
             </button>
+
+
 
         </div>
 
 
+
     </section>
+
+
+
 
 
 
 
     <!-- LOADING -->
 
+
     <section id="loadingPage" class="page">
+
 
         <div class="loader"></div>
 
+
         <h2>
+
             Carregando...
+
         </h2>
+
 
     </section>
 
 
 
 
-    <!-- PRINCIPAL -->
+
+
+
+
+    <!-- HOME -->
+
 
     <section id="homePage" class="page">
 
 
+
         <button class="themeButton" onclick="changeTheme()">
+
             ☀
+
         </button>
+
+
+
 
 
         <button class="createButton">
+
             Criar Publicação
+
         </button>
+
+
+
 
 
         <div class="empty">
 
+
             Nenhum conteúdo disponível no momento.
+
 
         </div>
 
 
+
     </section>
+
+
 
 
 </div>
 
 
+
+
+
 <script src="script.js"></script>
 
+
 </body>
+
+
 </html>
